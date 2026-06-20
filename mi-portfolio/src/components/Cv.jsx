@@ -22,7 +22,7 @@ function Cv() {
                 Desarrollador full stack (frontend + backend + APIs) con base en desarrollo web, programación orientada a objetos y bases de datos.
               </p>
               <div className="row justify-content-center align-items-center">
-                  <Button onClick={() => window.open("https://drive.google.com/file/d/1K4QFQh8AM3FIZ7CYnsc0BtdXtKsEPZJ-/view?usp=sharing","_blank")} className="boton-vercv col-12 col-sm-6 col-md-5 col-lg-5">
+                  <Button onClick={() => window.open("https://drive.google.com/file/d/1BstXJA0kfEdt5hlRBpBL7DFZrPz6DL5r/view?usp=sharing","_blank")} className="boton-vercv col-12 col-sm-6 col-md-5 col-lg-5">
                     Ver currículum
                   </Button>
                 <div className="contenedor-redes col-sm-6">

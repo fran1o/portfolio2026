@@ -24,6 +24,7 @@ font-size: 30px;
   font-family: 'Playfair Display', serif;
   position: relative;
   z-index: 1;
+  margin-top: 20px;
 }
 
 
@@ -45,7 +46,7 @@ font-size: 30px;
 .glass-1 {
   width: 75px;
   height: 20px;
-  top: 35%;
+  top: 43%;
   left: 15%;
   justify-content: center;
 
@@ -54,7 +55,7 @@ font-size: 30px;
 .glass-2 {
   width: 75px;
   height: 20px;
-  bottom: 40%;
+  bottom: 34%;
   right: 20%;
   display: flex;
   justify-content: center;

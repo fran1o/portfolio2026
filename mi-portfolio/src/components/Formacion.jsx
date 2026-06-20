@@ -1,5 +1,4 @@
 import '../css/Formacion.css'
-
 function Formacion() {
   return (
     <>
@@ -15,7 +14,8 @@ function Formacion() {
             <h2>Programador Web</h2>
             <p className="texto-celeste">Universidad ORT - Finalizado</p>
             <img className="img-fluid diplomaORT" src="diplomas/diploma-ort.jpg" alt="imgDiplomaORT" />
-            <a href="https://drive.google.com/file/d/1G5n0liGG-9xGWC0X-AXnfnOTFmDGC3u2/view?usp=sharing" target="_blank">Escolaridad completa.</a>
+            
+            <button className="btn-proyectos" onClick={() => window.open('https://drive.google.com/file/d/1G5n0liGG-9xGWC0X-AXnfnOTFmDGC3u2/view?usp=sharing')}>Escolaridad completa</button>
           </div> 
         </div>
             

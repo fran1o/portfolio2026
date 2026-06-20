@@ -17,7 +17,7 @@ function Proyectos () {
     <>
 
     <div className="container">
-      <h2 className='text-center texto-blanco d-block d-md-none'>Proyectos</h2>
+      <h2 className='text-center mt-4 texto-blanco d-block d-md-none'>Proyectos</h2>
       <div className="d-flex justify-content-center">
     <Navbar className='navbar-proyectos' data-bs-theme="dark">
             
@@ -70,7 +70,7 @@ function Proyectos () {
 
             <div className="row justify-content-center">
 
-              <div className="col-md-5">
+              <div className="col-md-5 mt-2">
                 <Card className="card-proyectos h-100 align-items-center pt-5">
                   <Card.Img className='img-api-cliente img-fluid' variant="top" src="proyectos/fotoapi.png"
                   />
@@ -97,7 +97,7 @@ function Proyectos () {
                 </Card>
               </div>
 
-              <div className="col-md-5">
+              <div className="col-md-5 mt-2">
                 <Card className="card-proyectos h-100 align-items-center pt-5">
                   <Card.Img className='img-api-cliente img-fluid'
                     variant="top"
@@ -198,7 +198,7 @@ function Proyectos () {
 
               <div className="row justify-content-center">
 
-                <div className="col-md-5">
+                <div className="col-md-5 mt-2">
                   <Card className="card-proyectos h-100 align-items-center pt-5">
                     <Card.Img className='img-fluid img-zara' variant="top" src="proyectos/zara.png"
                     />
@@ -215,7 +215,7 @@ function Proyectos () {
                   </Card>
                 </div>
 
-                <div className="col-md-5">
+                <div className="col-md-5 mt-2">
                   <Card className="card-proyectos h-100 align-items-center pt-5">
                     <Card.Img className='img-fluid img-mvdmusic'
                       variant="top"
